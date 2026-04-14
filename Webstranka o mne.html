@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kristián Říha</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #f5d6a1, #f0b35a);
+            color: #333;
+            text-align: center;
+        }
+
+        /* HERO SEKCIa */
+        .hero {
+            height: 100vh;
+            background: url('IMG/IMG_5097.jpeg') center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 10px black;
+            animation: fadeIn 2s ease-in;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .video {
+            margin: 20px 0;
+        }
+
+        iframe {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 300px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        .socials {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .socials a {
+            text-decoration: none;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .instagram { background: #E1306C; }
+        .tiktok { background: #000; }
+        .spotify { background: #1DB954; }
+
+        .socials a:hover {
+            transform: scale(1.1);
+            opacity: 0.8;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Kristián Říha</h1>
+    <p>Gym • Lifestyle • Gaming</p>
+</section>
+
+<header>
+    <h1>O mne</h1>
+</header>
+
+<section>
+    <p>
+        Volám sa <strong>Kristián Říha</strong>, mám 16 rokov a pochádzam zo Skalice.
+        Medzi moje záľuby patrí gym, hranie hier ako Counter-Strike a FIFA, a trávenie času vonku.
+    </p>
+</section>
+
+<section>
+    <h2>Môj gym vlog</h2>
+
+    <div class="video">
+        <iframe width="560" height="315"
+        src="https://youtu.be/ppFfgfh4rm8?si=8ImFmD-lmqIl4AD6"
+        title="YouTube video player"
+        allowfullscreen></iframe>
+    </div>
+</section>
+
+<section>
+    <h2>Môj progress</h2>
+
+    <div class="gallery">
+        <img src="IMG/IMG_5097.jpeg" alt="Progress 1">
+        <img src="IMG/IMG_0750.jpeg" alt="Progress 2">
+    </div>
+</section>
+
+<section>
+    <h2>Sleduj ma</h2>
+
+    <div class="socials">
+        <a href="https://www.instagram.com/c.riha.99" target="_blank" class="instagram">Instagram</a>
+        <a href="https://www.tiktok.com/@k_i_k_i_n_0" target="_blank" class="tiktok">TikTok</a>
+        <a href="https://open.spotify.com/user/31nxof3s3mrbgetqwd6vhvwl4lbe" target="_blank" class="spotify">Spotify</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Kristián Říha</p>
+</footer>
+
+</body>
+</html>
